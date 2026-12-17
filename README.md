@@ -1,4 +1,4 @@
-### Hi, I'm fafa 👋
+### Hi, I'm fafa 🌸
 
 CS undergraduate at Monash University, specialising in Artificial Intelligence.
 I like algorithms, computer systems, and building small tools that actually ship.
