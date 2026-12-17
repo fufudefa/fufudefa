@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm fafa 👋
 
-<!--
-**fufudefa/fufudefa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS undergraduate at Monash University, specialising in Artificial Intelligence.
+I like algorithms, computer systems, and building small tools that actually ship.
 
-Here are some ideas to get you started:
+**Currently learning:** Python · MARIE assembly · digital logic · computer networks
+**Interests:** AI engineering · smart contract security · game theory
+**Toolbox:** Python · Git · VS Code · Hugo · Vercel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- fafa-space — personal site built with Hugo
+- More small tools on the way
+
+📫 Reach me through GitHub issues.
