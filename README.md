@@ -5,6 +5,7 @@ I like algorithms, computer systems, and building small tools that actually ship
 
 **Currently learning:** Python · MARIE assembly · digital logic · computer networks
 **Interests:** AI engineering · smart contract security · game theory
+
 **Toolbox:** Python · Git · VS Code · Hugo · Vercel
 
 **Projects**
